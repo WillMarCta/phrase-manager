@@ -1,0 +1,78 @@
+.phrase-card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.phrase-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+}
+
+.phrase-content {
+    margin-bottom: 20px;
+}
+
+.phrase-item {
+    margin-bottom: 15px;
+}
+
+.phrase-item:last-child {
+    margin-bottom: 0;
+}
+
+.phrase-label {
+    display: block;
+    font-weight: 600;
+    color: #2c3e50;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+}
+
+.phrase-text {
+    color: #34495e;
+    margin: 0;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+.phrase-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    border-top: 1px solid #ecf0f1;
+    padding-top: 15px;
+}
+
+.edit-button,
+.delete-button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.edit-button {
+    background-color: #3498db;
+    color: white;
+}
+
+.edit-button:hover {
+    background-color: #2980b9;
+}
+
+.delete-button {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.delete-button:hover {
+    background-color: #c0392b;
+}
