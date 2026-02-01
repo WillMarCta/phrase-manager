@@ -6,7 +6,7 @@ from pymongo.server_api import ServerApi
 
 async def get_client():
     """ function to get mongofb client"""
-    uri = "mongodb+srv://wmarquez:25859068Ww..@willmar.ro1lrnr.mongodb.net/?appName=willmar"
+    uri = "you need to introduce your uri here, remeber to use .env"
     client = AsyncMongoClient(uri, server_api=ServerApi('1'))
     return client
 
